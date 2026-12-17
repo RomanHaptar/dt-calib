@@ -1,0 +1,289 @@
+{
+ "theta": {
+  "tau": 0.761,
+  "minGap": 2.0735,
+  "accel": 2.1112,
+  "sigma": 0.34,
+  "speedFactor": 0.9921,
+  "K_q": 0.4637,
+  "K_v": 0.1879
+ },
+ "selected_iteration": 16,
+ "J_val": 0.1482200100065157,
+ "flow_rmse_val": 376.11753573054045,
+ "speed_mae_val": 5.3444291383425515,
+ "feasible": true,
+ "theta0": {
+  "tau": 1.0,
+  "minGap": 2.5,
+  "accel": 2.6,
+  "sigma": 0.5,
+  "speedFactor": 1.0,
+  "K_q": 0.5,
+  "K_v": 0.5
+ },
+ "J_val_theta0": 0.16140419641011208,
+ "theta0_feasible": false,
+ "spsa_settings": {
+  "iterations": 24,
+  "a": 0.12,
+  "c": 0.1,
+  "A": 3,
+  "alpha": 0.602,
+  "gamma": 0.101,
+  "seed": 7,
+  "sim_seed": 55,
+  "validate_every": 4,
+  "bounds": {
+   "tau": [
+    0.5,
+    1.6
+   ],
+   "minGap": [
+    1.0,
+    3.0
+   ],
+   "accel": [
+    1.2,
+    3.5
+   ],
+   "sigma": [
+    0.05,
+    0.8
+   ],
+   "speedFactor": [
+    0.9,
+    1.2
+   ],
+   "K_q": [
+    0.0,
+    1.5
+   ],
+   "K_v": [
+    0.0,
+    1.5
+   ]
+  },
+  "output": "results_corrected_05/calibration/theta_spsa.json"
+ },
+ "spsa_days": [
+  "2016-07-27",
+  "2016-08-03"
+ ],
+ "validation_days": [
+  "2016-08-09",
+  "2016-08-10"
+ ],
+ "protocol_id": "0a1c5f9d1f65723fdff342723dda36c745d616be0f0f0f92b96fe073cf15c4de",
+ "protocol_config": {
+  "experiment_id": "corrected_05",
+  "scenario": "scenario/scenario.json",
+  "results_dir": "results_corrected_05",
+  "dataset": {
+   "path": "data/raw/pems08_corridor_raw.csv",
+   "flow_unit": "veh_per_interval",
+   "speed_unit": "mph",
+   "source_interval_s": 300
+  },
+  "interval_s": 300,
+  "window": {
+   "start": "05:30",
+   "end": "21:00",
+   "warmup_intervals": 6
+  },
+  "split": {
+   "calibration_days": [
+    "2016-07-26",
+    "2016-07-27",
+    "2016-07-28",
+    "2016-08-02",
+    "2016-08-03",
+    "2016-08-04"
+   ],
+   "spsa_days": [
+    "2016-07-27",
+    "2016-08-03"
+   ],
+   "validation_days": [
+    "2016-08-09",
+    "2016-08-10"
+   ],
+   "test_days": [
+    "2016-08-16",
+    "2016-08-17",
+    "2016-08-18",
+    "2016-08-23",
+    "2016-08-24",
+    "2016-08-25"
+   ]
+  },
+  "replay": {
+   "mode": "historical",
+   "latency": 1
+  },
+  "seeds": [
+   101,
+   202,
+   303
+  ],
+  "sumo": {
+   "use_libsumo": true,
+   "step_length": 0.5,
+   "action_step_length": 0.5,
+   "time_to_teleport": 300,
+   "arrival_process": "regular"
+  },
+  "simulation_validity": {
+   "max_collisions": 0,
+   "max_teleports": 0,
+   "max_demand_discarded": 0,
+   "max_demand_waiting_end": null
+  },
+  "statistics": {
+   "alpha": 0.05,
+   "primary": {
+    "a": "B_sumo_calibrator",
+    "b": "C_proposed",
+    "latency": 1,
+    "metric": "flow_rmse"
+   },
+   "comparisons": [
+    {
+     "a": "B_sumo_calibrator",
+     "b": "C_proposed",
+     "latency": 1
+    },
+    {
+     "a": "A_uncalibrated",
+     "b": "C_proposed",
+     "latency": 1
+    },
+    {
+     "a": "A_uncalibrated",
+     "b": "B_sumo_calibrator",
+     "latency": 1
+    },
+    {
+     "a": "C1_no_offline",
+     "b": "C_proposed",
+     "latency": 1
+    },
+    {
+     "a": "C2_persistence",
+     "b": "C_proposed",
+     "latency": 1
+    },
+    {
+     "a": "C3_no_feedback",
+     "b": "C_proposed",
+     "latency": 1
+    },
+    {
+     "a": "B_sumo_calibrator",
+     "b": "C_proposed",
+     "latency": 3
+    }
+   ],
+   "secondary_correction": "holm_all_secondary"
+  },
+  "metrics": {
+   "rmspe_floor": 100.0,
+   "geh_threshold": 5.0
+  },
+  "spsa": {
+   "iterations": 24,
+   "a": 0.12,
+   "c": 0.1,
+   "A": 3,
+   "alpha": 0.602,
+   "gamma": 0.101,
+   "seed": 7,
+   "sim_seed": 55,
+   "validate_every": 4,
+   "bounds": {
+    "tau": [
+     0.5,
+     1.6
+    ],
+    "minGap": [
+     1.0,
+     3.0
+    ],
+    "accel": [
+     1.2,
+     3.5
+    ],
+    "sigma": [
+     0.05,
+     0.8
+    ],
+    "speedFactor": [
+     0.9,
+     1.2
+    ],
+    "K_q": [
+     0.0,
+     1.5
+    ],
+    "K_v": [
+     0.0,
+     1.5
+    ]
+   },
+   "output": "results_corrected_05/calibration/theta_spsa.json"
+  },
+  "strategies": {
+   "A_uncalibrated": {
+    "strategy": "uncalibrated",
+    "params": {
+     "beta0": 0.08
+    }
+   },
+   "B_sumo_calibrator": {
+    "strategy": "sumo_calibrator",
+    "params": {
+     "beta0": 0.08,
+     "use_speed": true
+    }
+   },
+   "C_proposed": {
+    "strategy": "proposed",
+    "params": {
+     "beta0": 0.08,
+     "estimator": "kalman",
+     "theta_file": "results_corrected_05/calibration/theta_spsa.json"
+    }
+   },
+   "C1_no_offline": {
+    "strategy": "proposed",
+    "params": {
+     "beta0": 0.08,
+     "estimator": "kalman"
+    }
+   },
+   "C2_persistence": {
+    "strategy": "proposed",
+    "params": {
+     "beta0": 0.08,
+     "estimator": "persistence",
+     "theta_file": "results_corrected_05/calibration/theta_spsa.json"
+    }
+   },
+   "C3_no_feedback": {
+    "strategy": "proposed",
+    "params": {
+     "beta0": 0.08,
+     "estimator": "kalman",
+     "theta_file": "results_corrected_05/calibration/theta_spsa.json",
+     "theta": {
+      "K_q": 0.0,
+      "K_v": 0.0
+     }
+    }
+   }
+  }
+ },
+ "selection": "minimum validation J among iterates feasible on calibration and validation days",
+ "optimization_score": "J/(1+J) if feasible, 1+V/(1+V) otherwise",
+ "wall_time_s": 9079
+}

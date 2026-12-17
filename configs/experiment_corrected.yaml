@@ -1,0 +1,104 @@
+# Main experiment configuration -- A/B/C are launched from this single file,
+# no SUMO XML is edited between modes.
+experiment_id: corrected_05
+scenario: scenario/scenario.json
+results_dir: results_corrected_05
+
+dataset:
+  path: data/raw/pems08_corridor_raw.csv     # PEMS08 (Caltrans PeMS D8), stations 5-18-6-14-76
+  flow_unit: veh_per_interval                # raw: vehicles per 5 min, all lanes
+  speed_unit: mph
+  source_interval_s: 300
+
+interval_s: 300            # replay interval (5 min)
+window:
+  start: "05:30"           # simulation begin (time of day)
+  end: "21:00"
+  warmup_intervals: 6      # 05:30-06:00 excluded from metrics
+
+# Disjoint split (AC-09): test days are never used for fitting anything.
+split:
+  calibration_days: [2016-07-26, 2016-07-27, 2016-07-28, 2016-08-02, 2016-08-03, 2016-08-04]
+  spsa_days: [2016-07-27, 2016-08-03]       # subset of calibration days used by the SPSA loop
+  validation_days: [2016-08-09, 2016-08-10] # model selection (SPSA early stopping)
+  test_days: [2016-08-16, 2016-08-17, 2016-08-18, 2016-08-23, 2016-08-24, 2016-08-25]
+
+replay:
+  mode: historical          # historical replay (mandatory); live mode is optional and not used
+  latency: 1                # measurement of interval k-1 is the newest one available at k
+
+seeds: [101, 202, 303]
+
+sumo:
+  use_libsumo: true
+  step_length: 0.5
+  action_step_length: 0.5
+  time_to_teleport: 300
+  arrival_process: regular   # evenly spaced departures, proportional route allocation
+
+simulation_validity:
+  max_collisions: 0
+  max_teleports: 0
+  max_demand_discarded: 0
+  max_demand_waiting_end: null  # report queues; a waiting vehicle is not discarded
+
+statistics:
+  alpha: 0.05
+  primary: {a: B_sumo_calibrator, b: C_proposed, latency: 1, metric: flow_rmse}
+  comparisons:
+    - {a: B_sumo_calibrator, b: C_proposed, latency: 1}
+    - {a: A_uncalibrated, b: C_proposed, latency: 1}
+    - {a: A_uncalibrated, b: B_sumo_calibrator, latency: 1}
+    - {a: C1_no_offline, b: C_proposed, latency: 1}
+    - {a: C2_persistence, b: C_proposed, latency: 1}
+    - {a: C3_no_feedback, b: C_proposed, latency: 1}
+    - {a: B_sumo_calibrator, b: C_proposed, latency: 3}
+  secondary_correction: holm_all_secondary
+
+metrics:
+  rmspe_floor: 100.0        # veh/h, denominator floor for RMSPE
+  geh_threshold: 5.0
+
+spsa:
+  iterations: 24
+  a: 0.12
+  c: 0.10
+  A: 3
+  alpha: 0.602
+  gamma: 0.101
+  seed: 7
+  sim_seed: 55              # common random numbers for theta+ / theta-
+  validate_every: 4
+  bounds:
+    tau:         [0.5, 1.6]
+    minGap:      [1.0, 3.0]
+    accel:       [1.2, 3.5]
+    sigma:       [0.05, 0.8]
+    speedFactor: [0.90, 1.20]
+    K_q:         [0.0, 1.5]
+    K_v:         [0.0, 1.5]
+  output: results_corrected_05/calibration/theta_spsa.json
+
+strategies:
+  A_uncalibrated:
+    strategy: uncalibrated
+    params: {beta0: 0.08}
+  B_sumo_calibrator:
+    strategy: sumo_calibrator
+    params: {beta0: 0.08, use_speed: true}
+  C_proposed:
+    strategy: proposed
+    params: {beta0: 0.08, estimator: kalman, theta_file: results_corrected_05/calibration/theta_spsa.json}
+  C1_no_offline:            # ablation: inner loop only, default SUMO parameters and gains
+    strategy: proposed
+    params: {beta0: 0.08, estimator: kalman}
+  C2_persistence:           # ablation: proposed pipeline, but persistence instead of Kalman estimator
+    strategy: proposed
+    params: {beta0: 0.08, estimator: persistence, theta_file: results_corrected_05/calibration/theta_spsa.json}
+  C3_no_feedback:           # same offline theta as C; tracking gains only are zeroed
+    strategy: proposed
+    params:
+      beta0: 0.08
+      estimator: kalman
+      theta_file: results_corrected_05/calibration/theta_spsa.json
+      theta: {K_q: 0.0, K_v: 0.0}

@@ -1,0 +1,22 @@
+<additional>
+    <inductionLoop id="e1_PEMS08_005_0" lane="m_n_start_0" pos="600.00" period="300" file="NUL"/>
+    <inductionLoop id="e1_PEMS08_005_1" lane="m_n_start_1" pos="600.00" period="300" file="NUL"/>
+    <inductionLoop id="e1_PEMS08_005_2" lane="m_n_start_2" pos="600.00" period="300" file="NUL"/>
+    <inductionLoop id="e1_PEMS08_005_3" lane="m_n_start_3" pos="600.00" period="300" file="NUL"/>
+    <inductionLoop id="e1_PEMS08_018_0" lane="m_acc0_0" pos="80.99" period="300" file="NUL"/>
+    <inductionLoop id="e1_PEMS08_018_1" lane="m_acc0_1" pos="80.99" period="300" file="NUL"/>
+    <inductionLoop id="e1_PEMS08_018_2" lane="m_acc0_2" pos="80.99" period="300" file="NUL"/>
+    <inductionLoop id="e1_PEMS08_018_3" lane="m_acc0_3" pos="80.99" period="300" file="NUL"/>
+    <inductionLoop id="e1_PEMS08_006_0" lane="m_acc1_0" pos="124.73" period="300" file="NUL"/>
+    <inductionLoop id="e1_PEMS08_006_1" lane="m_acc1_1" pos="124.73" period="300" file="NUL"/>
+    <inductionLoop id="e1_PEMS08_006_2" lane="m_acc1_2" pos="124.73" period="300" file="NUL"/>
+    <inductionLoop id="e1_PEMS08_006_3" lane="m_acc1_3" pos="124.73" period="300" file="NUL"/>
+    <inductionLoop id="e1_PEMS08_014_0" lane="m_acc2_0" pos="43.39" period="300" file="NUL"/>
+    <inductionLoop id="e1_PEMS08_014_1" lane="m_acc2_1" pos="43.39" period="300" file="NUL"/>
+    <inductionLoop id="e1_PEMS08_014_2" lane="m_acc2_2" pos="43.39" period="300" file="NUL"/>
+    <inductionLoop id="e1_PEMS08_014_3" lane="m_acc2_3" pos="43.39" period="300" file="NUL"/>
+    <inductionLoop id="e1_PEMS08_076_0" lane="m_acc3_0" pos="44.85" period="300" file="NUL"/>
+    <inductionLoop id="e1_PEMS08_076_1" lane="m_acc3_1" pos="44.85" period="300" file="NUL"/>
+    <inductionLoop id="e1_PEMS08_076_2" lane="m_acc3_2" pos="44.85" period="300" file="NUL"/>
+    <inductionLoop id="e1_PEMS08_076_3" lane="m_acc3_3" pos="44.85" period="300" file="NUL"/>
+</additional>

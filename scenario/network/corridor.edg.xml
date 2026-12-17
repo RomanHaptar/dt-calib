@@ -1,0 +1,23 @@
+<edges>
+    <edge id="m_n_start" from="n_start" to="div0" numLanes="4" speed="29.06" priority="10"/>
+    <edge id="m_div0" from="div0" to="mrg0" numLanes="4" speed="29.06" priority="10"/>
+    <edge id="m_mrg0" from="mrg0" to="acc0" numLanes="5" speed="29.06" priority="10"/>
+    <edge id="m_acc0" from="acc0" to="div1" numLanes="4" speed="29.06" priority="10"/>
+    <edge id="m_div1" from="div1" to="mrg1" numLanes="4" speed="29.06" priority="10"/>
+    <edge id="m_mrg1" from="mrg1" to="acc1" numLanes="5" speed="29.06" priority="10"/>
+    <edge id="m_acc1" from="acc1" to="div2" numLanes="4" speed="29.06" priority="10"/>
+    <edge id="m_div2" from="div2" to="mrg2" numLanes="4" speed="29.06" priority="10"/>
+    <edge id="m_mrg2" from="mrg2" to="acc2" numLanes="5" speed="29.06" priority="10"/>
+    <edge id="m_acc2" from="acc2" to="div3" numLanes="4" speed="29.06" priority="10"/>
+    <edge id="m_div3" from="div3" to="mrg3" numLanes="4" speed="29.06" priority="10"/>
+    <edge id="m_mrg3" from="mrg3" to="acc3" numLanes="5" speed="29.06" priority="10"/>
+    <edge id="m_acc3" from="acc3" to="n_end" numLanes="4" speed="29.06" priority="10"/>
+    <edge id="off0" from="div0" to="offEnd0" numLanes="1" speed="16.67" priority="5"/>
+    <edge id="on0" from="onStart0" to="mrg0" numLanes="1" speed="16.67" priority="5"/>
+    <edge id="off1" from="div1" to="offEnd1" numLanes="1" speed="16.67" priority="5"/>
+    <edge id="on1" from="onStart1" to="mrg1" numLanes="1" speed="16.67" priority="5"/>
+    <edge id="off2" from="div2" to="offEnd2" numLanes="1" speed="16.67" priority="5"/>
+    <edge id="on2" from="onStart2" to="mrg2" numLanes="1" speed="16.67" priority="5"/>
+    <edge id="off3" from="div3" to="offEnd3" numLanes="1" speed="16.67" priority="5"/>
+    <edge id="on3" from="onStart3" to="mrg3" numLanes="1" speed="16.67" priority="5"/>
+</edges>

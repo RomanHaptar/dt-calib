@@ -1,0 +1,22 @@
+<routes>
+    <route id="r_entry_off0" edges="m_n_start off0"/>
+    <route id="r_entry_off1" edges="m_n_start m_div0 m_mrg0 m_acc0 off1"/>
+    <route id="r_entry_off2" edges="m_n_start m_div0 m_mrg0 m_acc0 m_div1 m_mrg1 m_acc1 off2"/>
+    <route id="r_entry_off3" edges="m_n_start m_div0 m_mrg0 m_acc0 m_div1 m_mrg1 m_acc1 m_div2 m_mrg2 m_acc2 off3"/>
+    <route id="r_entry_exit" edges="m_n_start m_div0 m_mrg0 m_acc0 m_div1 m_mrg1 m_acc1 m_div2 m_mrg2 m_acc2 m_div3 m_mrg3 m_acc3"/>
+    <route id="r_on0_off1" edges="on0 m_mrg0 m_acc0 off1"/>
+    <route id="r_on0_off2" edges="on0 m_mrg0 m_acc0 m_div1 m_mrg1 m_acc1 off2"/>
+    <route id="r_on0_off3" edges="on0 m_mrg0 m_acc0 m_div1 m_mrg1 m_acc1 m_div2 m_mrg2 m_acc2 off3"/>
+    <route id="r_on0_exit" edges="on0 m_mrg0 m_acc0 m_div1 m_mrg1 m_acc1 m_div2 m_mrg2 m_acc2 m_div3 m_mrg3 m_acc3"/>
+    <route id="r_on1_off2" edges="on1 m_mrg1 m_acc1 off2"/>
+    <route id="r_on1_off3" edges="on1 m_mrg1 m_acc1 m_div2 m_mrg2 m_acc2 off3"/>
+    <route id="r_on1_exit" edges="on1 m_mrg1 m_acc1 m_div2 m_mrg2 m_acc2 m_div3 m_mrg3 m_acc3"/>
+    <route id="r_on2_off3" edges="on2 m_mrg2 m_acc2 off3"/>
+    <route id="r_on2_exit" edges="on2 m_mrg2 m_acc2 m_div3 m_mrg3 m_acc3"/>
+    <route id="r_on3_exit" edges="on3 m_mrg3 m_acc3"/>
+    <route id="cal_PEMS08_005" edges="m_n_start m_div0 m_mrg0 m_acc0 m_div1 m_mrg1 m_acc1 m_div2 m_mrg2 m_acc2 m_div3 m_mrg3 m_acc3"/>
+    <route id="cal_PEMS08_018" edges="m_acc0 m_div1 m_mrg1 m_acc1 m_div2 m_mrg2 m_acc2 m_div3 m_mrg3 m_acc3"/>
+    <route id="cal_PEMS08_006" edges="m_acc1 m_div2 m_mrg2 m_acc2 m_div3 m_mrg3 m_acc3"/>
+    <route id="cal_PEMS08_014" edges="m_acc2 m_div3 m_mrg3 m_acc3"/>
+    <route id="cal_PEMS08_076" edges="m_acc3"/>
+</routes>

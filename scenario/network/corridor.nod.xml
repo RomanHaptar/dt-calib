@@ -1,0 +1,24 @@
+<nodes>
+    <node id="n_start" x="0.00" y="0.00" type="priority"/>
+    <node id="div0" x="720.66" y="0.00" type="priority"/>
+    <node id="mrg0" x="821.21" y="0.00" type="priority"/>
+    <node id="acc0" x="921.21" y="0.00" type="priority"/>
+    <node id="div1" x="1152.02" y="0.00" type="priority"/>
+    <node id="mrg1" x="1276.87" y="0.00" type="priority"/>
+    <node id="acc1" x="1376.87" y="0.00" type="priority"/>
+    <node id="div2" x="1588.39" y="0.00" type="priority"/>
+    <node id="mrg2" x="1660.71" y="0.00" type="priority"/>
+    <node id="acc2" x="1747.50" y="0.00" type="priority"/>
+    <node id="div3" x="1880.60" y="0.00" type="priority"/>
+    <node id="mrg3" x="1955.35" y="0.00" type="priority"/>
+    <node id="acc3" x="2045.05" y="0.00" type="priority"/>
+    <node id="n_end" x="2489.90" y="0.00" type="priority"/>
+    <node id="offEnd0" x="870.66" y="-60.00" type="priority"/>
+    <node id="onStart0" x="621.21" y="-60.00" type="priority"/>
+    <node id="offEnd1" x="1302.02" y="-60.00" type="priority"/>
+    <node id="onStart1" x="1076.87" y="-60.00" type="priority"/>
+    <node id="offEnd2" x="1738.39" y="-60.00" type="priority"/>
+    <node id="onStart2" x="1460.71" y="-60.00" type="priority"/>
+    <node id="offEnd3" x="2030.60" y="-60.00" type="priority"/>
+    <node id="onStart3" x="1755.35" y="-60.00" type="priority"/>
+</nodes>

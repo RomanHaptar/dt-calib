@@ -1,0 +1,174 @@
+{
+  "name": "PEMS08 corridor (stations 5-18-6-14-76)",
+  "net": "scenario/network/corridor.net.xml",
+  "routes": "scenario/routes/routes.rou.xml",
+  "vtypes": "scenario/routes/vtypes.add.xml",
+  "detectors_add": "scenario/detectors/detectors.add.xml",
+  "mapping": "scenario/mapping/detector_mapping.csv",
+  "detectors": [
+    "PEMS08_005",
+    "PEMS08_018",
+    "PEMS08_006",
+    "PEMS08_014",
+    "PEMS08_076"
+  ],
+  "gaps_m": [
+    402.2,
+    499.4,
+    289.3,
+    299.0
+  ],
+  "detector_x_m": [
+    600.0,
+    1002.2,
+    1501.6,
+    1790.8999999999999,
+    2089.8999999999996
+  ],
+  "length_m": 2489.8999999999996,
+  "origins": [
+    "entry",
+    "on0",
+    "on1",
+    "on2",
+    "on3"
+  ],
+  "routes_od": [
+    {
+      "id": "r_entry_off0",
+      "origin": "entry",
+      "dest": "off0"
+    },
+    {
+      "id": "r_entry_off1",
+      "origin": "entry",
+      "dest": "off1"
+    },
+    {
+      "id": "r_entry_off2",
+      "origin": "entry",
+      "dest": "off2"
+    },
+    {
+      "id": "r_entry_off3",
+      "origin": "entry",
+      "dest": "off3"
+    },
+    {
+      "id": "r_entry_exit",
+      "origin": "entry",
+      "dest": "exit"
+    },
+    {
+      "id": "r_on0_off1",
+      "origin": "on0",
+      "dest": "off1"
+    },
+    {
+      "id": "r_on0_off2",
+      "origin": "on0",
+      "dest": "off2"
+    },
+    {
+      "id": "r_on0_off3",
+      "origin": "on0",
+      "dest": "off3"
+    },
+    {
+      "id": "r_on0_exit",
+      "origin": "on0",
+      "dest": "exit"
+    },
+    {
+      "id": "r_on1_off2",
+      "origin": "on1",
+      "dest": "off2"
+    },
+    {
+      "id": "r_on1_off3",
+      "origin": "on1",
+      "dest": "off3"
+    },
+    {
+      "id": "r_on1_exit",
+      "origin": "on1",
+      "dest": "exit"
+    },
+    {
+      "id": "r_on2_off3",
+      "origin": "on2",
+      "dest": "off3"
+    },
+    {
+      "id": "r_on2_exit",
+      "origin": "on2",
+      "dest": "exit"
+    },
+    {
+      "id": "r_on3_exit",
+      "origin": "on3",
+      "dest": "exit"
+    }
+  ],
+  "diverges": [
+    {
+      "i": 0,
+      "after_detector": "PEMS08_005",
+      "edge": "off0"
+    },
+    {
+      "i": 1,
+      "after_detector": "PEMS08_018",
+      "edge": "off1"
+    },
+    {
+      "i": 2,
+      "after_detector": "PEMS08_006",
+      "edge": "off2"
+    },
+    {
+      "i": 3,
+      "after_detector": "PEMS08_014",
+      "edge": "off3"
+    }
+  ],
+  "merges": [
+    {
+      "i": 0,
+      "before_detector": "PEMS08_018",
+      "edge": "on0"
+    },
+    {
+      "i": 1,
+      "before_detector": "PEMS08_006",
+      "edge": "on1"
+    },
+    {
+      "i": 2,
+      "before_detector": "PEMS08_014",
+      "edge": "on2"
+    },
+    {
+      "i": 3,
+      "before_detector": "PEMS08_076",
+      "edge": "on3"
+    }
+  ],
+  "main_edges": [
+    "m_n_start",
+    "m_div0",
+    "m_mrg0",
+    "m_acc0",
+    "m_div1",
+    "m_mrg1",
+    "m_acc1",
+    "m_div2",
+    "m_mrg2",
+    "m_acc2",
+    "m_div3",
+    "m_mrg3",
+    "m_acc3"
+  ],
+  "speed_limit_mps": 29.06,
+  "main_lanes": 4
+}

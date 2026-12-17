@@ -1,0 +1,9 @@
+strategy,latency,n_runs,n_valid,n_invalid,grid_complete,eligible_for_comparison,status,warmup_collisions,warmup_teleports,warmup_demand_discarded,evaluation_collisions,evaluation_teleports,evaluation_demand_discarded
+A_uncalibrated,1,18,18,0,True,True,complete_valid,0,0,0,0,0,0
+B_sumo_calibrator,1,18,18,0,True,True,complete_valid,0,0,0,0,0,0
+B_sumo_calibrator,3,18,18,0,True,True,complete_valid,0,0,0,0,0,0
+C1_no_offline,1,18,11,7,True,False,inadmissible,0,0,0,1,1,801
+C2_persistence,1,18,13,5,True,False,inadmissible,8,8,0,0,0,0
+C3_no_feedback,1,18,18,0,True,True,complete_valid,0,0,0,0,0,0
+C_proposed,1,18,18,0,True,True,complete_valid,0,0,0,0,0,0
+C_proposed,3,18,18,0,True,True,complete_valid,0,0,0,0,0,0
